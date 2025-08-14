@@ -19,7 +19,7 @@ export const instace = axios.create({
 
 function App() {
 
-
+  const newState = 2
   const [products, setProducts] = useState([])
   const [users, setUsers] = useState([])
   const [user, setUser] = useState(null);
